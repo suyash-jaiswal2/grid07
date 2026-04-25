@@ -1,0 +1,21 @@
+
+# Core LLM orchestration
+langchain>=0.2.16
+langchain-core>=0.2.38
+langchain-groq>=0.1.9
+langchain-openai>=0.1.23   # optional fallback
+langgraph>=0.2.14
+
+# Vector database
+chromadb>=0.5.5
+
+# Local embeddings (no API key required)
+sentence-transformers>=3.0.1
+
+# Structured outputs & validation
+pydantic>=2.8.0
+
+# Utilities
+python-dotenv>=1.0.1
+rich>=13.7.0                # beautiful terminal output
+numpy>=1.26.4
